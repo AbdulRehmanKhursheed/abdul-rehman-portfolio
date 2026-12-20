@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og.png",
+        url: "/og-v2.png",
         width: 1200,
         height: 630,
         alt: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
     description:
       "Main author of a Next.js storefront with 10 live brands and a visual builder that launches a new brand in about 2 hours. TypeScript, CI/CD, web performance.",
-    images: ["/og.png"],
+    images: ["/og-v2.png"],
   },
   robots: { index: true, follow: true },
 };
