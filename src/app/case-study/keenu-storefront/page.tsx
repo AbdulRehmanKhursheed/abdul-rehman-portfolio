@@ -4,14 +4,14 @@ import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Keenu One Storefront — Case Study | Malik Abdul Rehman Khursheed",
+  title: "Keenu One Storefront and Builder | Case Study | Malik Abdul Rehman Khursheed",
   description:
-    "Primary engineer on a multi-tenant restaurant storefront: one Next.js 16 / React 19 codebase serving merchants on their own domains, with edge tenant-resolution, SSR + JSON-LD SEO, a registry-driven theme system and a visual builder merchants design their stores in. Seven brands live in production.",
+    "How one Next.js 16 codebase serves 10 restaurant brands on their own domains, and the visual builder merchants use to edit, preview and publish their stores without a deploy.",
   alternates: { canonical: "/case-study/keenu-storefront" },
   openGraph: {
-    title: "Keenu One Storefront — Case Study",
+    title: "Keenu One Storefront and Builder | Case Study",
     description:
-      "One codebase, seven live merchant brands. Edge tenant-resolution, SSR + JSON-LD SEO, a registry-driven theme system and a visual storefront builder. Primary engineer.",
+      "One codebase, 10 live brands, and a visual builder with drafts, version history and publish checks. Primary engineer.",
     type: "article",
     url: "/case-study/keenu-storefront",
     images: [
@@ -19,24 +19,24 @@ export const metadata: Metadata = {
         url: "/case-study/keenu-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Siroc storefront on desktop, served from the multi-tenant Keenu One codebase",
+        alt: "Siroc storefront on desktop, served from the Keenu One codebase",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Keenu One Storefront — Case Study",
+    title: "Keenu One Storefront and Builder | Case Study",
     description:
-      "One codebase, seven live merchant brands. Edge tenant-resolution, SSR + JSON-LD SEO, a visual storefront builder. Primary engineer.",
+      "One codebase, 10 live brands, and a visual builder merchants use to publish their stores. Primary engineer.",
     images: ["/case-study/keenu-og.jpg"],
   },
 };
 
 const FACTS = [
   { label: "ROLE", value: "Primary engineer" },
-  { label: "STACK", value: "Next.js 16 · React 19" },
-  { label: "LIVE", value: "7 brands in production" },
-  { label: "SCOPE", value: "Menu · cart · checkout · theming · builder" },
+  { label: "STACK", value: "Next.js 16 · React 19 · Puck · Go BFF" },
+  { label: "LIVE", value: "10 brands on one codebase" },
+  { label: "SCOPE", value: "Storefront · builder · CI/CD" },
 ];
 
 export default function KeenuStorefrontCaseStudy() {
@@ -64,17 +64,15 @@ export default function KeenuStorefrontCaseStudy() {
               className="font-display text-h1 mb-5"
               style={{ color: `rgb(var(--text-primary))` }}
             >
-              One codebase, many merchant domains.
+              One codebase, 10 brands, and a builder to edit them.
             </h1>
             <p
               className="text-lg leading-relaxed"
               style={{ color: `rgb(var(--text-secondary))` }}
             >
-              I&apos;m the primary engineer on the Keenu One storefront — a
-              multi-tenant ordering platform where a single Next.js codebase
-              serves many restaurants, each on their own branded domain, and
-              merchants design their own store in a visual builder I built on
-              top of it. Seven brands are live in production, the first at{" "}
+              I&apos;m the primary engineer on the Keenu One storefront. One
+              Next.js codebase serves 10 restaurant brands, each on its own
+              domain, starting with{" "}
               <a
                 href="https://sirocpk.com"
                 target="_blank"
@@ -83,7 +81,8 @@ export default function KeenuStorefrontCaseStudy() {
               >
                 sirocpk.com
               </a>
-              .
+              . Since October 2026 I&apos;ve been building the visual builder
+              merchants use to edit those stores themselves.
             </p>
           </header>
 
@@ -114,140 +113,144 @@ export default function KeenuStorefrontCaseStudy() {
             ))}
           </dl>
 
-          <Section title="Context">
+          <Section title="The builder">
             <p>
-              Keenu One is a restaurant-commerce platform. The storefront is the
-              customer-facing piece: browse a menu, customise items, check out,
-              track the order. The hard requirement was multi-tenancy —{" "}
-              <strong>one codebase serving N restaurants</strong>, each on their
-              own domain (e.g. sirocpk.com), with their own branding, menu and
-              configuration. No per-merchant forks.
+              Merchants open their real storefront on a canvas in the merchant
+              portal. They click a word to change it, click a section to change
+              its spacing, colours or fonts, add pages, and preview the draft
+              before customers see it. Publishing doesn&apos;t need a deploy,
+              and each published version is kept, so a merchant can go back to
+              an earlier one.
             </p>
             <p>
-              I run an agent-assisted workflow on this codebase, and the
-              interesting engineering is the scaffolding that makes it safe at
-              this scale: typed API clients, registry-driven parity suites,
-              design-token contracts and enforced review gates.
+              It&apos;s built on <strong>Puck</strong>. Drafts are stored apart
+              from the published store, with undo and version history. Before
+              publishing, checks warn about low contrast and text that&apos;s
+              hard to read. New merchants get a guided setup for their first
+              store.
+            </p>
+            <h3 className="case-h3">The parts catalog under it</h3>
+            <p>
+              The builder works because every theme is made of the same{" "}
+              <strong>37 parts</strong>: header, hero, menu, cart, checkout,
+              order pages, footer and the blocks a custom page is made of. Each
+              part has several looks and is styled only through the store&apos;s
+              design tokens, so any look takes any brand&apos;s colours. A theme
+              is now a starting set of looks instead of separate code.
+            </p>
+            <p>
+              I wrote almost all of it: the editor in the portal, the canvas in
+              the storefront, the shared builder logic and most of the catalog.
+              That was about 480 commits between October and December 2026.
             </p>
           </Section>
 
-          <Section title="Architecture">
-            <h3 className="case-h3">Tenant resolution at the edge</h3>
+          <Section title="The storefront">
+            <h3 className="case-h3">Tenant lookup before render</h3>
             <p>
-              Every request resolves its tenant before anything renders.
-              Middleware maps the incoming host to an org id, signs it into an
-              HMAC cookie, and forwards it on a header the browser can&apos;t
-              spoof. Client-supplied identity headers are stripped and rebuilt
-              server-side, so one merchant can never read another&apos;s data.
-              The host-to-merchant mapping itself is a custom-domains table I
-              built end to end — the Go migration and admin API, the BFF
-              resolver with a long-lived cache, and the admin screen where ops
-              attach a domain to a restaurant.
+              Every request finds its tenant before anything renders.
+              Middleware maps the host to an org id, signs it into an HMAC
+              cookie and passes it on a header the browser can&apos;t set.
+              Identity headers from the client are stripped and rebuilt on the
+              server, so one merchant can&apos;t read another&apos;s data.
+            </p>
+            <p>
+              The host-to-merchant mapping is a custom-domains feature I built
+              end to end: the database migration and Go API in the merchants
+              service, the resolver in the Go BFF, the admin screen in the
+              portal, and the storefront cookie.
             </p>
 
-            <h3 className="case-h3">Server-rendered, SEO-first</h3>
+            <h3 className="case-h3">Server-rendered for search</h3>
             <p>
-              Pages are server-rendered with structured{" "}
-              <strong>JSON-LD</strong> (Restaurant, Menu, Product, Breadcrumb),
-              dynamic sitemaps and per-merchant metadata — because a storefront
-              that doesn&apos;t rank doesn&apos;t sell. Cart and client state run
-              on Zustand, versioned and scoped per-org so switching merchants
-              never leaks a basket.
+              Pages are server-rendered with <strong>JSON-LD</strong>{" "}
+              (Restaurant, Menu, Product, Breadcrumb), dynamic sitemaps and
+              metadata per merchant. The cart runs on Zustand, versioned and
+              scoped per org, so switching merchants never carries a basket
+              across.
             </p>
 
-            <h3 className="case-h3">A manifest-driven theme system</h3>
+            <h3 className="case-h3">Themes</h3>
             <p>
-              Each theme is a module that declares its design tokens and
-              capabilities in a manifest; the storefront reads that manifest
-              and renders accordingly. It&apos;s built as a{" "}
-              <strong>house of themes</strong> — architected to host many — and
-              today seven brands run on it in production: Siroc, If You Like
-              Cheese, Down South, Caffè Praha, Cantina, Purple Cow and Braci,
-              with Cosmo on staging and launching next. The registry holds
-              ten themes.
+              Each theme is a module with a manifest of design tokens and
+              capabilities, behind a registry and a typed config. Lint rules
+              stop one theme importing another, and parity suites fail a new
+              theme by name until it behaves like the rest. Eight of the
+              themes are mostly mine. Ten brands run on it today: Siroc, If You
+              Like Cheese, Down South, Caffè Praha, Cantina, Purple Cow, Braci,
+              Sweetverse, Cosmo and Bazaar Pro.
             </p>
-            <h3 className="case-h3">A parts catalog, and a builder on top</h3>
+          </Section>
+
+          <Section title="Tests and delivery">
             <p>
-              The part I&apos;m most proud of. Under every theme sits a{" "}
-              <strong>parts catalog</strong>: 29 shared parts — header, hero,
-              menu, cart, checkout, order pages, footer, and the blocks a
-              custom page is made of — each with several looks, styled only
-              through store tokens so any look wears any brand&apos;s palette.
-              A theme became a starting choice of looks rather than separate
-              code; a blank base theme is assembled from the catalog alone.
-              The merchant portal&apos;s <strong>visual builder</strong> opens
-              the real storefront on a canvas: click a word to reword it, click
-              a box to style its spacing, corners, borders, shadows and colours,
-              set phone-specific values, pick fonts, drag sections, build
-              custom pages, and publish — with drafts, version history, undo
-              and publish checks that warn about unreadable colours or broken
-              sections. Nothing deploys per merchant.
+              I wrote 1,200+ of the storefront&apos;s unit test files (Vitest)
+              and all 44 Playwright end-to-end specs. I run its CI/CD and its
+              staging and production deploys.
+            </p>
+            <p>
+              On the <strong>Go BFF</strong> behind the storefront I&apos;m the
+              top contributor. I took test coverage of the gateway clients from
+              about 30% to 99% and of the logic from about 54% to 99%, and added
+              race-detector runs to CI.
+            </p>
+            <p>
+              I use coding agents on this codebase every day. The typed API
+              clients, parity suites and design-token contracts are what keep
+              that safe at this size.
             </p>
           </Section>
 
           <Section title="What we rejected">
             <p>
-              <strong>Per-merchant forks</strong> were the fast way to ship the
-              first store, but every fork multiplies maintenance and drift. One
-              codebase with a manifest-driven theme system keeps a single surface
-              to secure, test and improve — the cost is a stricter theming
-              contract, which is the right trade for a platform meant to host
-              many.
+              <strong>A fork per merchant</strong> was the fast way to ship the
+              first store, but every fork adds maintenance and drift. One
+              codebase means one thing to secure, test and fix. The cost is a
+              stricter theme contract, which is worth it for a platform meant
+              to host many brands.
             </p>
             <p>
-              Tenancy resolves from the host{" "}
-              <strong>at the edge into an HMAC-signed cookie</strong> rather than
-              trusting a subdomain or a client-supplied header — identity a
-              browser can&apos;t spoof, so one merchant can never read
-              another&apos;s data. Subdomain-only routing would have been simpler
-              but weaker.
+              Tenancy comes from the host,{" "}
+              <strong>signed into an HMAC cookie</strong>, instead of trusting
+              a header the client sends. That way a browser can&apos;t claim to
+              be a different merchant.
             </p>
             <p>
-              Cart state runs on <strong>Zustand, scoped per-org</strong>, not
-              server state: a basket is cheap and shouldn&apos;t round-trip on
-              every tap over a slow connection. Server state earns its keep for
-              catalog and orders — not the cart.
+              The cart lives in <strong>Zustand, scoped per org</strong>, not
+              in server state. A basket is cheap and shouldn&apos;t make a round
+              trip on every tap over a slow connection. Server state is for the
+              catalog and orders.
             </p>
           </Section>
 
           <Section title="The storefront, live">
             <p>
-              The first merchant — Siroc — running in production on{" "}
-              <strong>sirocpk.com</strong>: branded header, server-rendered menu,
-              category navigation, and the Zustand-backed cart. The same codebase
-              renders any merchant&apos;s theme from its manifest.
+              Siroc, the first merchant, running on <strong>sirocpk.com</strong>:
+              branded header, server-rendered menu, category navigation and the
+              Zustand cart. The same codebase renders every other brand from its
+              own theme manifest.
             </p>
             <Figure
               src="/case-study/keenu-desktop.webp"
-              alt="Siroc storefront on desktop — branded header, food carousel, category navigation and menu, served from the multi-tenant Keenu One codebase"
-              caption="Desktop — sirocpk.com. Branded header, category nav and server-rendered menu, all driven by the merchant's theme manifest."
+              alt="Siroc storefront on desktop: branded header, food carousel, category navigation and menu, served from the Keenu One codebase"
+              caption="Desktop, sirocpk.com. Header, category nav and menu all come from the merchant's theme manifest."
             />
             <Figure
               src="/case-study/keenu-mobile.webp"
-              alt="Siroc storefront on mobile — category cards, menu list with prices and add-to-cart, served from the multi-tenant Keenu One codebase"
-              caption="Mobile — same codebase, same theme manifest, responsive down to the phone."
+              alt="Siroc storefront on mobile: category cards and menu list with prices and add-to-cart, served from the Keenu One codebase"
+              caption="Mobile. Same codebase, same theme manifest."
             />
           </Section>
 
           <Section title="Honest scope">
             <p>
-              I&apos;m the <strong>primary engineer</strong> on the storefront
-              — <strong>85% of the surviving source</strong> by git blame
-              (about 319,000 of 375,000 lines across 2,688 files), with the next
-              contributor under 6%. That covers the substance: menu, cart,
-              checkout, order tracking, theming, the parts catalog (98% mine)
-              and SEO. Other engineers have contributed along the way. On the
-              storefront&apos;s <strong>Go BFF</strong> I&apos;m the top
-              committer at 44% of the code — tenant resolution, menu, checkout
-              rules and order flows, and most of its tests — with the rest from
-              the wider platform team. I also own the storefront&apos;s CI/CD
-              and staging deploys. I don&apos;t claim the whole Keenu One
-              platform: the merchant dashboard and the backend services are the
-              wider team&apos;s work — on the merchant dashboard I built the
-              storefront builder and its theme, branding, SEO and domain
-              screens (84% of that feature), and in the Go merchants service I
-              added the custom-domains table and API. Seven merchants are live
-              today; the registry holds ten themes, eight of them mine.
+              By git blame I wrote about <strong>82% of the storefront&apos;s
+              current code</strong>. Other engineers have contributed too. On the
+              Go BFF I&apos;m the top contributor, not the only one. The merchant
+              portal and the backend services are the wider team&apos;s work; in
+              the portal I built the builder and the theme, branding, SEO and
+              domain screens, and in the merchants service I added the custom
+              domains table and API. The builder is new and still changing.
             </p>
           </Section>
 
@@ -255,11 +258,9 @@ export default function KeenuStorefrontCaseStudy() {
             <p>
               Next.js 16 (App Router, React Server Components), React 19 with
               the React Compiler, TypeScript, Tailwind CSS 4, Zustand, Zod.
-              Vitest and Playwright with visual-regression baselines; a
-              Storybook gallery that doubles as the builder&apos;s picture
-              catalog. Server-side integration with a Go BFF (top committer —
-              tenant resolution, menu, checkout and order flows). SSR + JSON-LD
-              for SEO. Self-hosted fonts and a custom CDN image loader.
+              Builder on Puck. Vitest and Playwright. A Go BFF between the
+              storefront and the backend services. SSR and JSON-LD for SEO.
+              Self-hosted fonts and a custom CDN image loader.
             </p>
           </Section>
 

@@ -20,9 +20,7 @@ const HeroSection = () => {
       <div className="container-custom">
         <div className="animate-rise flex flex-col sm:flex-row sm:items-start sm:justify-between gap-8">
           <div className="w-full sm:w-auto sm:max-w-2xl">
-            <p className="eyebrow mb-3">
-              Senior Software Engineer · Full-stack
-            </p>
+            <p className="eyebrow mb-3">Senior Full-Stack Engineer</p>
             <h1
               className="font-display text-display"
               style={{ color: `rgb(var(--text-primary))` }}
@@ -34,8 +32,9 @@ const HeroSection = () => {
               className="mt-5 text-lg md:text-xl leading-snug text-balance"
               style={{ color: `rgb(var(--text-primary))` }}
             >
-              I build and run multi-tenant commerce platforms — one Next.js
-              codebase, many live merchant brands, measured on real traffic.
+              I build restaurant commerce software. One Next.js codebase,{" "}
+              <span className="tabular-nums">10</span> live brands, and a
+              builder merchants use to edit their own stores.
             </p>
 
             <div
@@ -52,28 +51,25 @@ const HeroSection = () => {
                 >
                   Keenu One storefront
                 </a>{" "}
-                — <span className="tabular-nums">85%</span> of a{" "}
-                <span className="tabular-nums">375,000</span>-line Next.js 16 /
-                React 19 codebase, with{" "}
-                <span className="tabular-nums">seven</span> merchant brands live
-                on their own domains. I also built the visual storefront
-                builder merchants design those stores in — a parts catalog
-                under every theme, edited on a live canvas, published without
-                a deploy. I own the delivery path around it too: the{" "}
-                <span className="tabular-nums">1,145</span>-file test suite,
-                Playwright browser journeys, the Prometheus and web-vitals
-                instrumentation, Docker, CI/CD, staging and production deploys.
+                and wrote about <span className="tabular-nums">82%</span> of its
+                code. My latest work is the visual storefront builder: merchants
+                edit their live store on a canvas, preview a draft, publish
+                without a deploy, and restore an earlier version if they need
+                to. I also wrote{" "}
+                <span className="tabular-nums">1,200+</span> of its unit test
+                files and all <span className="tabular-nums">44</span> Playwright
+                end-to-end specs, and I run its CI/CD and production deploys.
               </p>
               <p>
-                I&apos;m also the top contributor to that storefront&apos;s{" "}
+                On the backend I&apos;m the top contributor to the storefront&apos;s{" "}
                 <span style={{ color: `rgb(var(--text-primary))` }}>Go</span>{" "}
-                backend-for-frontend, and before this I led frontend on
-                Pakistan&apos;s largest B2C grocery web app — Core Web Vitals:
-                Passed, <span className="tabular-nums">INP 169 ms</span>,
-                Lighthouse <span className="tabular-nums">92</span>, organic
-                search from zero to{" "}
-                <span className="tabular-nums">156K</span> clicks under
-                Pakistani 3G/4G conditions.
+                BFF, where I took gateway test coverage from about{" "}
+                <span className="tabular-nums">30%</span> to{" "}
+                <span className="tabular-nums">99%</span>. Before Keenu I led
+                frontend on Bazaar&apos;s grocery web app: Core Web Vitals passed,{" "}
+                <span className="tabular-nums">INP 169 ms</span>, Lighthouse{" "}
+                <span className="tabular-nums">92</span>, and Google organic
+                clicks from zero to <span className="tabular-nums">156K</span>.
               </p>
             </div>
 
@@ -126,8 +122,7 @@ const HeroSection = () => {
                 className="w-1.5 h-1.5 rounded-full"
                 style={{ background: `rgb(var(--accent))` }}
               />
-              Available for senior full-stack / frontend roles — remote, or
-              Islamabad, Pakistan
+              Open to senior full-stack roles, remote or in Islamabad, Pakistan
             </p>
           </div>
 

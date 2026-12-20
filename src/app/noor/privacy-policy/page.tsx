@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Noor: Muslim Companion",
+  title: "Privacy Policy | Noor: Muslim Companion",
   description: "Privacy policy for Noor: Muslim Companion app. Learn how we handle your data.",
 };
 
@@ -35,11 +35,11 @@ export default function NoorPrivacyPolicy() {
               share this data. This includes:
             </p>
             <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 pl-2">
-              <li>Prayer records — which of the 5 daily prayers you marked as prayed or missed</li>
-              <li>Mood entries — your mood ratings and the motivational responses you received</li>
-              <li>Streak &amp; goals — your daily habit streak count and goal completion status</li>
+              <li>Prayer records: which of the 5 daily prayers you marked as prayed or missed</li>
+              <li>Mood entries: your mood ratings and the motivational responses you received</li>
+              <li>Streak &amp; goals: your daily habit streak count and goal completion status</li>
               <li>
-                Prayer settings — your selected calculation method and madhhab, coordinates — cached latitude/longitude
+                Prayer settings: your selected calculation method and madhhab, and cached latitude/longitude coordinates
                 to calculate accurate prayer times (stored locally, never sent to our servers)
               </li>
             </ul>

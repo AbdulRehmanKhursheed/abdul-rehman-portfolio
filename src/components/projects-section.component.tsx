@@ -1,7 +1,8 @@
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import projects, { type Project } from "../data/projects";
 
-function prettyHost(url: string) {
+function prettyHost(url?: string) {
+  if (!url) return "";
   try {
     return new URL(url).hostname.replace(/^www\./, "");
   } catch {
@@ -18,6 +19,7 @@ function prettyHost(url: string) {
 function unlinkedBadge(project: Project) {
   if (project.retired) return "retired";
   if (project.internal) return "internal";
+  if (!project.link) return "offline";
   return null;
 }
 

@@ -1,21 +1,21 @@
 % Résumé of Malik Abdul Rehman Khursheed.
 %
-% Build:  npm run generate:resume   (Tectonic -> public/pdf/, then an ATS text-layer check)
+% Build:  npm run generate:resume   (pdfTeX -> public/pdf/, then an ATS text-layer check)
 %
-% Layout follows Jake Gutierrez's résumé template (MIT), the format of the
-% March 2025 résumé that got the best response rate. Every number below was
-% re-verified against the KeenuOne repos with git blame on 2026-11-06:
-%   storefront: 318,682 of 375,133 src lines (85%); next contributor 5.8%
-%   unit tests: 993 of 1,145 test files first added by Abdul; 19 of 19 e2e suites
-%   themes: 10 in the registry, 8 written mostly by Abdul; 7 brands live (Cosmo on staging, launching next)
-%   parts catalog (src/catalog): 29 parts, 95,370 of 97,362 lines (98%)
-%   storefront infra: devops 10/10, .github 22/39, Makefile 85/123 commits
-%   Go BFF: top contributor, 19,302 of 44,103 lines (44%); 65 of 118 test files
-%   merchant portal storefront-config (builder): 22,413 of 26,523 lines (84%)
-%   custom domains: storefront_domains migration + API (merchants-service),
-%     BFF resolver, portal admin screen, storefront cookie - all Abdul's
+% Layout follows Jake Gutierrez's résumé template (MIT), the same structure as
+% his Overleaf résumé that got the best response rate. Numbers re-verified
+% against the KeenuOne repos with git blame on 2026-12-20:
+%   storefront: 433,360 of 527,907 src lines (82%); 1,521 of 2,083 non-merge commits
+%   tests: 1,200+ unit test files first added by Abdul; all 44 Playwright e2e specs
+%   live brands on one codebase (HTTP 200): 10
+%   builder: portal editor 94.7%, storefront canvas 99.4%, builder logic 97% his
+%   parts catalog: 37 part folders, 90% his
+%   Go BFF: top contributor, 112 of 366 commits; gateway coverage ~30% -> 99%
+%   Go services commits: merchants 104, merchant-bff 35, identity 31, menu 19, order 18
+%   keenucapital.com and keenu.pk 100% his; bazaartech.com Astro site his
+%   (from a designer's mockup); Terraform: S3, CloudFront, ACM, Route 53
 % Bazaar receipts (bazaarapp.com retired 2026): LCP -40%, Lighthouse 92,
-% INP 169 ms, 156K GSC clicks, ~$450/month CDN saving, +47% AOV.
+% 156K GSC clicks, ~$450/month CDN saving, +47% AOV.
 %
 % ATS rules: no hyphenation, no ligatures, no icon glyphs, plain hyphens in
 % date ranges, real URLs as link text.
@@ -99,7 +99,7 @@
 
 \begin{center}
   {\LARGE \textbf{Malik Abdul Rehman Khursheed}} \\ \vspace{3pt}
-  \textit{Front-End Heavy Full-Stack Engineer (React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL)} \\ \vspace{3pt}
+  \textit{Senior Full-Stack Engineer (React, Next.js, TypeScript, Node.js, Go, PostgreSQL)} \\ \vspace{3pt}
   \small Islamabad, Pakistan (UTC+5), open to remote $|$
   +92 304 591 9454 $|$
   \href{mailto:malik.ali5560@gmail.com}{malik.ali5560@gmail.com} \\ \vspace{1pt}
@@ -109,33 +109,32 @@
 \end{center}
 
 \vspace{-4pt}
-\small Senior software engineer with nearly 6 years of experience building and scaling high-traffic web
-applications. Specialized in React, Next.js and TypeScript, with backend experience in Node.js, NestJS
-and Go. Architected and built the Keenu One restaurant storefront, now live for seven brands, and the
-visual builder merchants design their stores in. Track record of improving web performance, cutting
-infrastructure costs and raising order value. Experienced in Agile, TDD and mentoring teams.
+\small Senior full-stack engineer with about six years of experience, mostly in React, Next.js and TypeScript,
+with Go and Node.js on the backend. I'm the primary engineer on the Keenu One storefront, a multi-tenant
+Next.js app that runs 10 live brands from one codebase, and I built the visual builder merchants use to
+edit and publish their stores. Before that I led frontend on Bazaar's grocery web app.
 
 %-----------KEY ACHIEVEMENTS-----------
 \section{KEY ACHIEVEMENTS}
 \resumeBulletsStart
-    \resumeItem{\textbf{Seven restaurant brands live:} Architected and built the Keenu One storefront, one Next.js codebase that serves sirocpk.com, ifyoulikecheese.com, downsouth.coffee, caffepraha.com, cantinapk.com, purplecowpk.com and bracipk.com, plus the visual builder each merchant designs their store in.}
-    \resumeItem{\textbf{Web Vitals improvement:} Co-led an image optimization and CDN pipeline on Bazaar's flagship web app that cut LCP by \textbf{40\%} and passed Core Web Vitals at Lighthouse \textbf{92}.}
-    \resumeItem{\textbf{\$450/month CDN cost saving:} Caching and asset optimization across web and Android, about \textbf{\$5,400} a year.}
+    \resumeItem{\textbf{10 brands on one codebase:} Built the Keenu One storefront from its first commit. It now serves 10 live brands on their own domains. Wrote about 82\% of its code.}
+    \resumeItem{\textbf{Visual store builder:} Built the editor merchants use to change their live store on a canvas, preview a draft and publish without a deploy, with version history and restore.}
+    \resumeItem{\textbf{Backend test coverage:} Took the Go backend-for-frontend's gateway test coverage from about \textbf{30\%} to \textbf{99\%} and added race-detector runs to CI.}
+    \resumeItem{\textbf{Web Vitals and CDN cost:} Co-led the image and CDN pipeline on Bazaar's web app. LCP down \textbf{40\%}, Core Web Vitals passed, CDN costs down \textbf{\$450/month}.}
     \resumeItem{\textbf{Revenue impact:} Built the gamification feature that raised average order value by \textbf{47\%}.}
-    \resumeItem{\textbf{Organic growth:} Technical SEO work that grew Google organic search from near zero to \textbf{156K} clicks.}
 \resumeBulletsEnd
 
 %-----------TECHNICAL SKILLS-----------
 \section{TECHNICAL SKILLS}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Languages}: TypeScript, JavaScript, HTML, CSS, Go, Python (working knowledge) \\
-    \textbf{Frontend}: React, Next.js (App Router, Server Components), Redux Toolkit, React Query, Zustand, Zod, Tailwind CSS, SCSS, MUI, Radix UI \\
-    \textbf{Backend}: Node.js, NestJS, Express.js, Go, REST APIs, OpenAPI (Swagger), MongoDB, PostgreSQL, Firebase Auth, OAuth 2.0 and OIDC (Zitadel) \\
-    \textbf{Testing}: Vitest, Jest, React Testing Library, Playwright (end-to-end and visual regression), Go testing, Storybook \\
-    \textbf{Cloud and DevOps}: AWS (S3, CloudFront, Lambda, Route 53), Docker, GitHub Actions, CI/CD, Vercel, Prometheus, Grafana \\
-    \textbf{Performance and SEO}: Core Web Vitals (LCP, INP, CLS), Lighthouse, real-user monitoring, CDN caching, image optimization, structured data \\
-    \textbf{Practices}: Agile, TDD, SOLID, Clean Architecture, micro-frontends, code review, mentoring, AI-assisted development
+    \textbf{Languages}: TypeScript, JavaScript, Go, HTML, CSS, SQL, Python (basic) \\
+    \textbf{Frontend}: React, Next.js (App Router, Server Components), Zustand, Redux Toolkit, React Query, Zod, Tailwind CSS, Radix UI, MUI, SCSS \\
+    \textbf{Backend}: Node.js, NestJS, Go (go-zero), REST APIs, OpenAPI, backend-for-frontend, multi-tenancy, PostgreSQL \\
+    \textbf{Testing}: Vitest, Jest, React Testing Library, Playwright, Go testing \\
+    \textbf{Cloud and DevOps}: AWS (S3, CloudFront, ACM, Route 53), Terraform, Docker, Kubernetes deployments, GitHub Actions, CI/CD, Vercel \\
+    \textbf{Performance and SEO}: Core Web Vitals (LCP, INP, CLS), Lighthouse, image optimization, CDN caching, technical SEO, structured data \\
+    \textbf{Practices}: code review, mentoring, SOLID, Agile, AI-assisted development (Claude Code, Cursor)
   }}
 \end{itemize}
 \vspace{-12pt}
@@ -145,47 +144,53 @@ infrastructure costs and raising order value. Experienced in Agile, TDD and ment
 \resumeSubHeadingListStart
 
   \resumeSubheading
-    {Bazaar Technologies (now Keenu One)}{Islamabad, Pakistan}
-    {Senior Software Engineer II}{Mar 2023 - Present}
+    {Bazaar Technologies, Islamabad}{Mar 2023 - Present}
+    {Senior Software Engineer II, Keenu One}{Jul 2026 - Present}
     \resumeItemListStart
-      \resumeGroup{Keenu One restaurant commerce platform}
-      \resumeItem{Lead engineer of the Keenu One storefront (Next.js 16, React 19, TypeScript). Architected and built it, took it from first commit to three live restaurant brands in under four months, and to \textbf{seven live brands} today.}
-      \resumeItem{Designed the multi-brand theme system: one codebase serves every restaurant, and a new brand ships as a theme plus config instead of a separate project. Built eight of its ten themes.}
-      \resumeItem{Built the \textbf{visual storefront builder}: a catalog of \textbf{29} shared parts (header, hero, menu, cart, checkout, orders, footer, custom-page blocks), each with several looks, under every theme. A merchant opens their real store on a canvas in the merchant dashboard (React, Vite), clicks any word to reword it, clicks any box to style it, sets phone-specific values, builds custom pages and publishes with no deploy, with drafts, version history, undo and publish checks.}
-      \resumeItem{Built custom-domain support end to end: the domains table and admin API in the Go merchants service, the cached resolver in the Go BFF, the per-restaurant domains screen in the dashboard and the storefront's tenant cookie.}
-      \resumeItem{Built the test suite the team ships behind: \textbf{990+} Vitest unit test files and all \textbf{19} Playwright end-to-end suites with visual-regression baselines, sharded on GitHub Actions on every push.}
-      \resumeItem{Own the storefront's Docker image, CI/CD pipelines, staging and production deployments. Added real-user performance monitoring (Web Vitals to Prometheus), so LCP, INP and CLS are measured on live customer traffic.}
-      \resumeItem{Top contributor to the storefront's \textbf{Go} backend-for-frontend (tenant resolution, menu, checkout rules and order flows). Wrote most of its tests, taking coverage from about 30\% to 99\%, and added race-detector runs to CI. In the Go identity service, added admin access checks (Zitadel), service-account token caching and OpenAPI generation.}
-      \resumeGroup{Bazaar Web App}
-      \resumeItem{Led frontend development of Bazaar's flagship B2C grocery web app (\textbf{Next.js, NestJS}) for 100k+ active users. The app was retired in 2026 when the company moved to Keenu.}
-      \resumeItem{Co-led the image and CDN optimization that cut LCP by 40\% and passed Core Web Vitals, and reduced CDN costs by \$450/month.}
-      \resumeItem{Built the gamification feature that raised average order value by 47\%, and drove the migration from MUI to Tailwind CSS and Radix UI.}
-      \resumeItem{Built the Partner Portal in React, and automated invoice generation and tax calculations that the Finance team used to do by hand.}
-      \resumeItem{Promoted twice: to Senior Software Engineer in Dec 2024 and to Senior Software Engineer II in Jul 2026.}
+      \resumeItem{Primary engineer on the Keenu One storefront (Next.js 16, React 19, TypeScript). Started it in May 2026 and took it to 10 live brands, including sirocpk.com, ifyoulikecheese.com and caffepraha.com.}
+      \resumeItem{Designed the theme system so a new brand ships as a theme plus config, not a new project. Built 8 of its 11 themes.}
+      \resumeItem{Built the visual storefront builder: a catalog of \textbf{37} parts (header, menu, cart, checkout, footer and more), each with several looks. Merchants click any text or block on their real store to change it, build custom pages and publish with drafts, undo, version history and contrast checks.}
+      \resumeItem{Built custom domains end to end: domains table and API in the Go merchants service, resolver in the Go BFF, admin screen in the merchant dashboard.}
+      \resumeItem{Wrote most of the storefront's tests: \textbf{1,200+} Vitest unit test files and all \textbf{44} Playwright end-to-end specs, run on every push in GitHub Actions.}
+      \resumeItem{Run the storefront's CI/CD, its Docker image and releases to staging and production.}
+      \resumeItem{Top contributor to the storefront's Go backend-for-frontend (tenant resolution, menu, checkout and orders). Also worked in the Go merchants, identity, menu and order services.}
+      \resumeItem{Built keenucapital.com and keenu.pk, rebuilt bazaartech.com in Astro, and set up their AWS hosting in Terraform (S3, CloudFront, ACM, Route 53).}
+    \resumeItemListEnd
+  \resumeSubSubheading
+    {Senior Software Engineer}{Dec 2024 - Jul 2026}
+    \resumeItemListStart
+      \resumeItem{Led frontend of Bazaar's B2C grocery web app (Next.js, NestJS BFF) for 100k+ active users, until it was retired in 2026.}
+      \resumeItem{Co-led the image and CDN work that cut LCP by 40\%, passed Core Web Vitals at Lighthouse 92 and saved about \$450 a month.}
+      \resumeItem{Technical SEO that grew Google organic search from near zero to \textbf{156K} clicks.}
+      \resumeItem{Built the gamification feature that raised average order value by 47\%.}
+    \resumeItemListEnd
+  \resumeSubSubheading
+    {Software Engineer}{Mar 2023 - Dec 2024}
+    \resumeItemListStart
+      \resumeItem{Built the Partner Portal in React and automated the invoice and tax calculations the Finance team used to do by hand.}
+      \resumeItem{Moved the web app from MUI to Tailwind CSS and Radix UI.}
     \resumeItemListEnd
 
   \resumeSubheading
-    {Orcalo Holdings}{Rawalpindi, Pakistan}
+    {Orcalo Holdings, Rawalpindi}{Aug 2021 - Mar 2023}
     {Senior Frontend Engineer and Junior Frontend Team Lead}{Oct 2021 - Mar 2023}
     \resumeItemListStart
       \resumeItem{Hired, mentored and managed a team of \textbf{24} junior frontend developers, reporting to the Frontend Lead.}
       \resumeItem{Delivered client projects in React, Next.js and Angular.}
-      \resumeItem{Introduced the Component-Container pattern to separate UI from business logic, making components easier to test and maintain.}
-      \resumeItem{Added React Query to legacy Redux-heavy apps, cutting duplicate API calls and unnecessary re-renders.}
+      \resumeItem{Introduced the Component-Container pattern to keep UI apart from business logic.}
+      \resumeItem{Added React Query to older Redux-heavy apps, cutting duplicate API calls.}
     \resumeItemListEnd
   \resumeSubSubheading
     {Junior Node.js Developer}{Aug 2021 - Oct 2021}
     \resumeItemListStart
-      \resumeItem{Built APIs and server-side integrations with Airtable, Twilio SMS and SendGrid.}
-      \resumeItem{Documented TypeScript processes, including database schemas.}
+      \resumeItem{Built APIs and integrations with Airtable, Twilio SMS and SendGrid.}
     \resumeItemListEnd
 
   \resumeSubheading
-    {Web Mekanics}{Rawalpindi, Pakistan}
-    {Software Engineer Intern (Frontend and Python)}{Nov 2020 - Jun 2021}
+    {Web Mekanics, Rawalpindi}{Nov 2020 - Jun 2021}
+    {Software Engineer Intern (Frontend and Python)}{}
     \resumeItemListStart
-      \resumeItem{Built responsive frontends for automobile products.}
-      \resumeItem{Built REST APIs in Django for real-time data insights.}
+      \resumeItem{Built responsive frontends for automobile products and REST APIs in Django.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -193,11 +198,10 @@ infrastructure costs and raising order value. Experienced in Agile, TDD and ment
 %-----------PROJECTS-----------
 \section{HIGHLIGHTED PROJECTS}
 \resumeBulletsStart
-    \resumeItem{\textbf{Keenu One Storefront}: \href{https://www.sirocpk.com}{sirocpk.com}, \href{https://www.ifyoulikecheese.com}{ifyoulikecheese.com}, \href{https://www.downsouth.coffee}{downsouth.coffee}, \href{https://www.caffepraha.com}{caffepraha.com}, \href{https://www.cantinapk.com}{cantinapk.com}, \href{https://www.purplecowpk.com}{purplecowpk.com}, \href{https://www.bracipk.com}{bracipk.com} $|$ Next.js 16, React 19, TypeScript, Go}
-    \resumeItem{\textbf{Keenu One Merchant Dashboard and Storefront Builder}: \href{https://console.keenu.one}{console.keenu.one} (login required) $|$ React 19, Vite, TypeScript}
-    \resumeItem{\textbf{Keenu Corporate Site}: \href{https://keenu.pk}{keenu.pk} $|$ Next.js, Tailwind CSS. Built end-to-end.}
-    \resumeItem{\textbf{Bazaar Grocery App}: \href{https://play.google.com/store/apps/details?id=bazaar.tech.com}{Google Play}, 1M+ downloads $|$ Contributed features on Android and web.}
-    \resumeItem{\textbf{Check My DBS}: DBS certificate verification platform for UK companies $|$ React, Next.js, TypeScript, RTK Query}
+    \resumeItem{\textbf{Keenu One Storefront}: \href{https://www.sirocpk.com}{sirocpk.com}, \href{https://www.ifyoulikecheese.com}{ifyoulikecheese.com}, \href{https://www.caffepraha.com}{caffepraha.com}, \href{https://www.downsouth.coffee}{downsouth.coffee}, \href{https://www.cantinapk.com}{cantinapk.com} and 5 more $|$ Next.js 16, React 19, TypeScript, Go}
+    \resumeItem{\textbf{Keenu One Merchant Dashboard and Store Builder}: \href{https://console.keenu.one}{console.keenu.one} (login required) $|$ React 19, Vite, TypeScript, Puck}
+    \resumeItem{\textbf{Company sites}: \href{https://keenucapital.com}{keenucapital.com} (Astro), \href{https://keenu.pk}{keenu.pk} (Next.js) $|$ AWS, Terraform}
+    \resumeItem{\textbf{Check My DBS}: DBS certificate verification for UK companies $|$ React, Next.js, TypeScript, RTK Query}
 \resumeBulletsEnd
 
 %-----------EDUCATION-----------
@@ -206,9 +210,8 @@ infrastructure costs and raising order value. Experienced in Agile, TDD and ment
 
 %-----------CERTIFICATIONS-----------
 \section{CERTIFICATIONS AND COURSES}
-\small Microsoft Technology Associate (MTA): Introduction to Programming Using Python $|$
-React with Redux and Next.js (Academind) $|$ Angular Mastery (Academind) $|$
-AWS Technical Essentials $|$ Node.js (Code with Mosh)
+\small React with Redux and Next.js (Academind) $|$ Angular Mastery (Academind) $|$
+AWS Technical Essentials $|$ Node.js (Code with Mosh) $|$ MTA: Introduction to Programming Using Python
 
 %-----------ACHIEVEMENTS-----------
 \section{ACHIEVEMENTS AND AWARDS}

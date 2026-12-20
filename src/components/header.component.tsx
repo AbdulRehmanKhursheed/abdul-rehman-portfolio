@@ -44,7 +44,7 @@ const Header = () => {
     setIsMenuOpen(false);
     const el = document.getElementById(id);
     if (!el) {
-      // Not on the homepage — navigate there with the hash.
+      // Not on the homepage, so navigate there with the hash.
       router.push(`/#${id}`);
       return;
     }
@@ -92,7 +92,7 @@ const Header = () => {
             </span>
           </button>
 
-          {/* Nav — mono, right-aligned, no pill */}
+          {/* Nav: mono, right-aligned, no pill */}
           <nav className="hidden md:flex items-center gap-8">
             {NAV.map((item, i) => (
               <button

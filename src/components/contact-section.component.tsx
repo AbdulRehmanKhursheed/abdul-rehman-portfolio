@@ -26,8 +26,8 @@ const ContactSection = () => {
               className="text-[0.975rem] md:text-base leading-relaxed mb-8"
               style={{ color: `rgb(var(--text-secondary))` }}
             >
-              Open to senior frontend roles — remote, or Islamabad / Rawalpindi.
-              Email or WhatsApp are the fastest ways to reach me.
+              Open to senior full-stack roles, remote or in Islamabad /
+              Rawalpindi. Email or WhatsApp is the fastest way to reach me.
             </p>
 
             <div>
