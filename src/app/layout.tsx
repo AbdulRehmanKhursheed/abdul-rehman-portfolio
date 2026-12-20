@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
   description:
-    "Senior full-stack engineer in Islamabad. Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores.",
+    "Senior full-stack engineer in Islamabad. Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, 2,500+ online orders a month, and a visual builder that cut a new brand's launch from a month to about 2 hours.",
   alternates: { canonical: "/" },
   keywords: [
     "Senior Full-Stack Engineer",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
     description:
-      "Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores. Before that, Core Web Vitals passed and organic clicks from 0 to 156K at Bazaar.",
+      "Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, 2,500+ online orders a month, and a visual builder that cut a new brand's launch from a month to about 2 hours. Before that, Core Web Vitals passed and organic clicks from 0 to about 1,000 a day at Bazaar.",
     type: "website",
     locale: "en_US",
     siteName: "Malik Abdul Rehman Khursheed",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
     description:
-      "Main author of a Next.js storefront with 10 live brands and a visual builder merchants use to publish their stores. TypeScript, CI/CD, web performance.",
+      "Main author of a Next.js storefront with 10 live brands and a visual builder that launches a new brand in about 2 hours. TypeScript, CI/CD, web performance.",
     images: ["/og.png"],
   },
   robots: { index: true, follow: true },

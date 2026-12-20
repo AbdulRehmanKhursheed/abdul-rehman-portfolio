@@ -17,7 +17,7 @@ const skills = [
   {
     group: "Cloud / Infra",
     items:
-      "AWS (S3 · CloudFront · Lambda · Route 53 · ACM) · Terraform · Docker · GitHub Actions · CI/CD · Vercel · semantic-release",
+      "AWS (S3 · CloudFront · Lambda · EC2 · Amplify) · Docker · GitHub Actions · CI/CD · Vercel",
   },
   {
     group: "Practice",
@@ -41,7 +41,7 @@ const experiences = [
       "Built custom domains end to end, from the dashboard screen to the backend services.",
       "Wrote the storefront's unit and end-to-end tests (Vitest, Playwright).",
       "Run the storefront's CI/CD and its staging and production deploys.",
-      "Built keenucapital.com (Astro) and keenu.pk (Next.js), and moved the company's marketing sites to AWS with Terraform.",
+      "Built keenucapital.com (Astro) and keenu.pk (Next.js), and hosted them on AWS (S3, CloudFront).",
       "Earlier, led frontend on Bazaar's grocery web app (Next.js, NestJS BFF). Worked with one other engineer on the image and CDN pipeline: LCP down 40%, INP 169 ms, Lighthouse 92, CDN costs down about $450 a month.",
       "Grew Google organic clicks on that app from 0 to 156K, moved it from MUI to Tailwind and Radix, and built a gamification feature that raised average order value by 47%. The app was shut down in 2026.",
     ],

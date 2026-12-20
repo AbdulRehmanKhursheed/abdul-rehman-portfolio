@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 export const metadata: Metadata = {
   title: "Keenu One Storefront and Builder | Case Study | Malik Abdul Rehman Khursheed",
   description:
-    "How one Next.js codebase serves 10 restaurant brands on their own domains, and the visual builder merchants use to edit, preview and publish their stores without a deploy.",
+    "How one Next.js codebase serves 10 restaurant brands on their own domains, and the visual builder used to edit, preview and publish their stores without a deploy.",
   alternates: { canonical: "/case-study/keenu-storefront" },
   openGraph: {
     title: "Keenu One Storefront and Builder | Case Study",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Keenu One Storefront and Builder | Case Study",
     description:
-      "One codebase, 10 live brands, and a visual builder merchants use to publish their stores. Main author.",
+      "One codebase, 10 live brands, and a visual builder that launches a new brand in about 2 hours. Main author.",
     images: ["/case-study/keenu-og.jpg"],
   },
 };
@@ -82,7 +82,7 @@ export default function KeenuStorefrontCaseStudy() {
                 sirocpk.com
               </a>
               . Since October 2026 I&apos;ve been building the visual builder
-              merchants use to edit those stores themselves.
+              our onboarding team uses to build and edit those stores without a developer.
             </p>
           </header>
 

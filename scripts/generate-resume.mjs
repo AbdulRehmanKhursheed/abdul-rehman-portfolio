@@ -33,10 +33,7 @@ const SECTION_TITLES = [
   "KEY ACHIEVEMENTS",
   "TECHNICAL SKILLS",
   "EXPERIENCE",
-  "HIGHLIGHTED PROJECTS",
   "EDUCATION",
-  "CERTIFICATIONS AND COURSES",
-  "ACHIEVEMENTS AND AWARDS",
 ];
 // Unicode dashes, arrows, no-break spaces and f-ligatures: parsers drop or
 // mis-tokenise them, so a keyword like "gamification" stops matching.

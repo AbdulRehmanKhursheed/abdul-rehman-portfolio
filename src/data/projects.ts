@@ -26,9 +26,9 @@ const projects: Project[] = [
   {
     projectName: "Keenu One Storefront Builder",
     tagline:
-      "Visual editor where restaurant merchants change their live store and publish it without a deploy.",
+      "Visual editor our onboarding team uses to build and change restaurant stores, with no developer and no deploy.",
     description:
-      "Merchants open their real storefront on a canvas, change text, colours, spacing and fonts, add pages, and preview the draft before publishing. Publishing doesn't need a deploy, and every published version is saved so they can restore an earlier one. Built on Puck, with drafts kept apart from the published store, undo, version history, a guided setup for new merchants, and publish checks that warn about low contrast and hard-to-read text. Underneath is a parts catalog I wrote (header, hero, menu, cart, checkout, order pages, footer, page blocks), each part with several looks, styled only through the store's design tokens. I built the builder between October and December 2026: the editor in the merchant portal, the canvas in the storefront, and the shared logic. I also built the theme, branding, SEO and custom-domain screens in the portal.",
+      "A new brand's store used to take about a month of engineering work. Now an onboarding team of 8 builds one in this editor in about two hours, once the logos and content are ready, and any merchant can do the same. New stores start with a guided setup of 14 short steps (about 36 minutes), with a search box that understands plain requests, even in Roman Urdu ('logo bada karo'). For any later change there is a full visual editor: they open the real storefront on a canvas, change text, colours, spacing and fonts, add pages, and preview the draft before publishing. Publishing doesn't need a deploy, and every published version is saved so they can restore an earlier one. Built on Puck, with drafts kept apart from the published store, undo, version history, a guided setup for new merchants, and publish checks that warn about low contrast and hard-to-read text. Underneath is a parts catalog I wrote (header, hero, menu, cart, checkout, order pages, footer, page blocks), each part with several looks, styled only through the store's design tokens. I built the builder between October and December 2026: the editor in the merchant portal, the canvas in the storefront, and the shared logic. I also built the theme, branding, SEO and custom-domain screens in the portal.",
     link: "https://console.keenu.one",
     caseStudyHref: "/case-study/keenu-storefront",
     technologies: [
@@ -46,7 +46,7 @@ const projects: Project[] = [
     internal: true,
     role: "Main author",
     year: "2026",
-    metric: { value: "No deploy", label: "merchants edit and publish their own store" },
+    metric: { value: "1 month to 2 hours", label: "time to launch a new brand's store" },
   },
   {
     projectName: "Keenu One Storefront",
@@ -103,9 +103,9 @@ const projects: Project[] = [
     projectName: "Keenu Capital",
     tagline: "Marketing site for Keenu Capital, built in Astro and hosted on AWS.",
     description:
-      "Built the site in Astro and set up its hosting on AWS with Terraform (S3, CloudFront, ACM, Route 53).",
+      "Built the site in Astro and hosted it on AWS (S3, CloudFront).",
     link: "https://keenucapital.com",
-    technologies: ["Astro", "AWS", "Terraform"],
+    technologies: ["Astro", "AWS"],
     category: "Web App",
     role: "Built it",
     year: "2026",

@@ -33,8 +33,9 @@ const HeroSection = () => {
               style={{ color: `rgb(var(--text-primary))` }}
             >
               I build restaurant commerce software. One Next.js codebase,{" "}
-              <span className="tabular-nums">10</span> live brands, and a
-              builder merchants use to edit their own stores.
+              <span className="tabular-nums">10</span> live brands taking{" "}
+              <span className="tabular-nums">2,500+</span> online orders a month, and a
+              builder that launches a new brand in about 2 hours instead of a month.
             </p>
 
             <div
@@ -51,8 +52,8 @@ const HeroSection = () => {
                 >
                   Keenu One storefront
                 </a>
-                . I built it from the first commit. My latest work is the visual storefront builder: merchants
-                edit their live store on a canvas, preview a draft, publish
+                . I built it from the first commit. My latest work is the visual storefront builder: our onboarding
+                team edits a live store on a canvas, preview a draft, publish
                 without a deploy, and restore an earlier version if they need
                 to. I also wrote its unit and end-to-end tests (Vitest,
                 Playwright), and I run its CI/CD and production deploys.
@@ -62,7 +63,8 @@ const HeroSection = () => {
                 frontend on Bazaar&apos;s grocery web app: Core Web Vitals passed,{" "}
                 <span className="tabular-nums">INP 169 ms</span>, Lighthouse{" "}
                 <span className="tabular-nums">92</span>, and Google organic
-                clicks from zero to <span className="tabular-nums">156K</span>.
+                clicks from zero to about{" "}
+                <span className="tabular-nums">1,000</span> a day.
               </p>
             </div>
 
