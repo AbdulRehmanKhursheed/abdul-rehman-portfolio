@@ -20,7 +20,6 @@ const personJsonLd = {
   ],
   knowsAbout: [
     "Full-Stack Development",
-    "Go",
     "Web Performance",
     "Core Web Vitals",
     "Next.js",

@@ -6,12 +6,12 @@ import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 export const metadata: Metadata = {
   title: "Keenu One Storefront and Builder | Case Study | Malik Abdul Rehman Khursheed",
   description:
-    "How one Next.js 16 codebase serves 10 restaurant brands on their own domains, and the visual builder merchants use to edit, preview and publish their stores without a deploy.",
+    "How one Next.js codebase serves 10 restaurant brands on their own domains, and the visual builder merchants use to edit, preview and publish their stores without a deploy.",
   alternates: { canonical: "/case-study/keenu-storefront" },
   openGraph: {
     title: "Keenu One Storefront and Builder | Case Study",
     description:
-      "One codebase, 10 live brands, and a visual builder with drafts, version history and publish checks. Primary engineer.",
+      "One codebase, 10 live brands, and a visual builder with drafts, version history and publish checks. Main author.",
     type: "article",
     url: "/case-study/keenu-storefront",
     images: [
@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Keenu One Storefront and Builder | Case Study",
     description:
-      "One codebase, 10 live brands, and a visual builder merchants use to publish their stores. Primary engineer.",
+      "One codebase, 10 live brands, and a visual builder merchants use to publish their stores. Main author.",
     images: ["/case-study/keenu-og.jpg"],
   },
 };
 
 const FACTS = [
-  { label: "ROLE", value: "Primary engineer" },
-  { label: "STACK", value: "Next.js 16 · React 19 · Puck · Go BFF" },
+  { label: "ROLE", value: "Main author" },
+  { label: "STACK", value: "Next.js · React · TypeScript · Puck" },
   { label: "LIVE", value: "10 brands on one codebase" },
   { label: "SCOPE", value: "Storefront · builder · CI/CD" },
 ];
@@ -70,7 +70,7 @@ export default function KeenuStorefrontCaseStudy() {
               className="text-lg leading-relaxed"
               style={{ color: `rgb(var(--text-secondary))` }}
             >
-              I&apos;m the primary engineer on the Keenu One storefront. One
+              I&apos;m the main author of the Keenu One storefront. One
               Next.js codebase serves 10 restaurant brands, each on its own
               domain, starting with{" "}
               <a
@@ -131,17 +131,16 @@ export default function KeenuStorefrontCaseStudy() {
             </p>
             <h3 className="case-h3">The parts catalog under it</h3>
             <p>
-              The builder works because every theme is made of the same{" "}
-              <strong>37 parts</strong>: header, hero, menu, cart, checkout,
-              order pages, footer and the blocks a custom page is made of. Each
+              The builder works because every theme is made of the same
+              parts: header, hero, menu, cart, checkout, order pages, footer and the blocks a custom page is made of. Each
               part has several looks and is styled only through the store&apos;s
               design tokens, so any look takes any brand&apos;s colours. A theme
               is now a starting set of looks instead of separate code.
             </p>
             <p>
               I wrote almost all of it: the editor in the portal, the canvas in
-              the storefront, the shared builder logic and most of the catalog.
-              That was about 480 commits between October and December 2026.
+              the storefront, the shared builder logic and most of the catalog,
+              between October and December 2026.
             </p>
           </Section>
 
@@ -156,9 +155,8 @@ export default function KeenuStorefrontCaseStudy() {
             </p>
             <p>
               The host-to-merchant mapping is a custom-domains feature I built
-              end to end: the database migration and Go API in the merchants
-              service, the resolver in the Go BFF, the admin screen in the
-              portal, and the storefront cookie.
+              end to end, from the dashboard screen to the backend services,
+              plus the signed cookie on the storefront side.
             </p>
 
             <h3 className="case-h3">Server-rendered for search</h3>
@@ -184,19 +182,13 @@ export default function KeenuStorefrontCaseStudy() {
 
           <Section title="Tests and delivery">
             <p>
-              I wrote 1,200+ of the storefront&apos;s unit test files (Vitest)
-              and all 44 Playwright end-to-end specs. I run its CI/CD and its
-              staging and production deploys.
-            </p>
-            <p>
-              On the <strong>Go BFF</strong> behind the storefront I&apos;m the
-              top contributor. I took test coverage of the gateway clients from
-              about 30% to 99% and of the logic from about 54% to 99%, and added
-              race-detector runs to CI.
+              I wrote the storefront&apos;s unit and end-to-end tests (Vitest,
+              Playwright). I set up its CI/CD and run its staging and production
+              deploys.
             </p>
             <p>
               I use coding agents on this codebase every day. The typed API
-              clients, parity suites and design-token contracts are what keep
+              clients, parity suites and design tokens are what keep
               that safe at this size.
             </p>
           </Section>
@@ -244,22 +236,22 @@ export default function KeenuStorefrontCaseStudy() {
 
           <Section title="Honest scope">
             <p>
-              By git blame I wrote about <strong>82% of the storefront&apos;s
-              current code</strong>. Other engineers have contributed too. On the
-              Go BFF I&apos;m the top contributor, not the only one. The merchant
-              portal and the backend services are the wider team&apos;s work; in
-              the portal I built the builder and the theme, branding, SEO and
-              domain screens, and in the merchants service I added the custom
-              domains table and API. The builder is new and still changing.
+              I&apos;m the main author of the storefront and built it from the
+              first commit. Other engineers added a feature here and there. The
+              merchant portal and the backend services are the wider
+              team&apos;s work. In the portal I built the builder and the
+              theme, branding, SEO and domain screens. I also shipped features
+              in the team&apos;s Go services using AI coding tools. The builder
+              is new and still changing.
             </p>
           </Section>
 
           <Section title="Stack">
             <p>
-              Next.js 16 (App Router, React Server Components), React 19 with
-              the React Compiler, TypeScript, Tailwind CSS 4, Zustand, Zod.
-              Builder on Puck. Vitest and Playwright. A Go BFF between the
-              storefront and the backend services. SSR and JSON-LD for SEO.
+              Next.js (App Router, React Server Components), React with the
+              React Compiler, TypeScript, Tailwind CSS, Zustand, Zod. Builder
+              on Puck. Vitest and Playwright. The backend services are the
+              team&apos;s. SSR and JSON-LD for SEO.
               Self-hosted fonts and a custom CDN image loader.
             </p>
           </Section>

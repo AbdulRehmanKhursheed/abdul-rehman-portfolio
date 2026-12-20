@@ -10,7 +10,7 @@ export interface Project {
   technologies: string[];
   category: "Web App" | "Mobile App" | "Infrastructure" | "Other";
   featured?: boolean;
-  /** True when Abdul is the lead author / primary engineer of the codebase. */
+  /** True when Abdul is the main author of the codebase. */
   leadAuthor?: boolean;
   /** True when the live URL is internal / login-gated and shouldn't be a public clickable link. */
   internal?: boolean;
@@ -28,15 +28,15 @@ const projects: Project[] = [
     tagline:
       "Visual editor where restaurant merchants change their live store and publish it without a deploy.",
     description:
-      "Merchants open their real storefront on a canvas, change text, colours, spacing and fonts, add pages, and preview the draft before publishing. Publishing doesn't need a deploy, and every published version is saved so they can restore an earlier one. Built on Puck, with drafts kept apart from the published store, undo, version history, a guided setup for new merchants, and publish checks that warn about low contrast and hard-to-read text. Underneath is a parts catalog I wrote: 37 parts (header, hero, menu, cart, checkout, order pages, footer, page blocks), each with several looks, styled only through the store's design tokens. I wrote almost all of the builder: the editor in the merchant portal, the canvas in the storefront, and the shared logic, about 480 commits between October and December 2026. I also built the theme, branding, SEO and custom-domain screens in the portal.",
+      "Merchants open their real storefront on a canvas, change text, colours, spacing and fonts, add pages, and preview the draft before publishing. Publishing doesn't need a deploy, and every published version is saved so they can restore an earlier one. Built on Puck, with drafts kept apart from the published store, undo, version history, a guided setup for new merchants, and publish checks that warn about low contrast and hard-to-read text. Underneath is a parts catalog I wrote (header, hero, menu, cart, checkout, order pages, footer, page blocks), each part with several looks, styled only through the store's design tokens. I built the builder between October and December 2026: the editor in the merchant portal, the canvas in the storefront, and the shared logic. I also built the theme, branding, SEO and custom-domain screens in the portal.",
     link: "https://console.keenu.one",
     caseStudyHref: "/case-study/keenu-storefront",
     technologies: [
-      "React 19",
-      "Next.js 16",
+      "React",
+      "Next.js",
       "TypeScript",
       "Puck",
-      "Tailwind CSS 4",
+      "Tailwind CSS",
       "Vite",
       "TanStack Query",
     ],
@@ -44,27 +44,26 @@ const projects: Project[] = [
     featured: true,
     leadAuthor: true,
     internal: true,
-    role: "Primary engineer",
+    role: "Main author",
     year: "2026",
-    metric: { value: "37 parts", label: "drafts · version history · publish checks" },
+    metric: { value: "No deploy", label: "merchants edit and publish their own store" },
   },
   {
     projectName: "Keenu One Storefront",
     tagline:
       "Restaurant ordering storefront. One Next.js codebase, ten live brands on their own domains.",
     description:
-      "One Next.js 16 / React 19 codebase serves ten brands, each on its own domain: Siroc, If You Like Cheese, Down South, Caffè Praha, Cantina, Purple Cow, Braci, Sweetverse, Cosmo and Bazaar Pro. I wrote about 82% of the current code. The tenant is resolved in middleware from the host, using a custom-domains feature I built end to end across the Go services, the portal and the storefront. Pages are server-rendered with JSON-LD for SEO. Themes sit behind a registry and a typed config, with lint rules that stop one theme importing another; eight of them are mostly mine. I built the menu, cart, checkout and order tracking, wrote 1,200+ of the unit test files and all 44 Playwright end-to-end specs, and run the storefront's CI/CD and production deploys. On the Go BFF behind it I'm the top contributor, and took gateway test coverage from about 30% to 99%.",
+      "One Next.js codebase serves ten brands, each on its own domain: Siroc, If You Like Cheese, Down South, Caffè Praha, Cantina, Purple Cow, Braci, Sweetverse, Cosmo and Bazaar Pro. I'm its main author and built it from the first commit. The tenant is resolved in middleware from the host, using a custom-domains feature I built end to end, from the dashboard screen to the backend services. Pages are server-rendered with JSON-LD for SEO. Themes sit behind a registry and a typed config, with lint rules that stop one theme importing another; eight of them are mostly mine. I built the menu, cart, checkout and order tracking, wrote its unit and end-to-end tests (Vitest, Playwright), and run the storefront's CI/CD and production deploys.",
     link: "https://www.sirocpk.com",
     caseStudyHref: "/case-study/keenu-storefront",
     technologies: [
-      "Next.js 16",
-      "React 19",
+      "Next.js",
+      "React",
       "React Compiler",
       "TypeScript",
-      "Tailwind CSS 4",
+      "Tailwind CSS",
       "Zustand",
       "Zod",
-      "Go (BFF)",
       "Vitest",
       "Playwright",
       "SSR / JSON-LD",
@@ -72,9 +71,9 @@ const projects: Project[] = [
     category: "Web App",
     featured: true,
     leadAuthor: true,
-    role: "Primary engineer",
+    role: "Main author",
     year: "2026",
-    metric: { value: "10 brands live", label: "one codebase · ~82% of the code mine" },
+    metric: { value: "10 brands live", label: "one codebase, each brand on its own domain" },
   },
   {
     projectName: "Bazaar Web App",
@@ -113,11 +112,11 @@ const projects: Project[] = [
   },
   {
     projectName: "Keenu Corporate Site",
-    tagline: "Keenu's payments and POS marketing site, built in Next.js 16.",
+    tagline: "Keenu's payments and POS marketing site, built in Next.js.",
     description:
-      "Built Keenu's public site for its payments and POS business in Next.js 16 with Tailwind, server-rendered for SEO.",
+      "Built Keenu's public site for its payments and POS business in Next.js with Tailwind, server-rendered for SEO.",
     link: "https://keenu.pk",
-    technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS"],
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     category: "Web App",
     role: "Built it",
     year: "2026",

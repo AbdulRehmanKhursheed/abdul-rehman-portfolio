@@ -12,11 +12,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
   description:
-    "Senior full-stack engineer in Islamabad. Primary engineer on the Keenu One storefront: one Next.js codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores. Top contributor to its Go BFF.",
+    "Senior full-stack engineer in Islamabad. Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores.",
   alternates: { canonical: "/" },
   keywords: [
     "Senior Full-Stack Engineer",
-    "Go",
     "Multi-tenant SaaS",
     "Storefront builder",
     "Web Performance",
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
     description:
-      "Primary engineer on the Keenu One storefront: one Next.js 16 codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores. Top contributor to its Go BFF. Before that, Core Web Vitals passed and organic clicks from 0 to 156K at Bazaar.",
+      "Main author of the Keenu One storefront: one Next.js codebase, 10 live brands, and a visual builder merchants use to edit and publish their stores. Before that, Core Web Vitals passed and organic clicks from 0 to 156K at Bazaar.",
     type: "website",
     locale: "en_US",
     siteName: "Malik Abdul Rehman Khursheed",
@@ -51,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Malik Abdul Rehman Khursheed | Senior Full-Stack Engineer",
     description:
-      "Primary engineer on a Next.js 16 storefront with 10 live brands and a visual builder merchants use to publish their stores. Go BFF, CI/CD, web performance.",
+      "Main author of a Next.js storefront with 10 live brands and a visual builder merchants use to publish their stores. TypeScript, CI/CD, web performance.",
     images: ["/og.png"],
   },
   robots: { index: true, follow: true },

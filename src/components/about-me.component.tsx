@@ -2,17 +2,17 @@ const skills = [
   {
     group: "Frontend",
     items:
-      "Next.js 16 (App Router · RSC) · React 19 · React Compiler · TypeScript · Puck · Redux / RTK · React Query · Zustand · Zod · Tailwind 4 · Radix · MUI · Astro · design tokens",
+      "Next.js (App Router · RSC) · React · React Compiler · TypeScript · Puck · Redux / RTK · React Query · Zustand · Zod · Tailwind · Radix · MUI · Astro · design tokens",
   },
   {
     group: "Backend / BFF",
     items:
-      "Go · Node.js · NestJS · Express · REST · backend-for-frontend · MongoDB · OAuth2 / OIDC (Zitadel) · Firebase Auth · OpenAPI",
+      "Node.js · NestJS · REST · backend-for-frontend · OpenAPI",
   },
   {
     group: "Testing",
     items:
-      "Vitest · Jest · React Testing Library · Playwright (e2e + visual regression) · Go behavioural tests · Storybook · contract tests · TDD",
+      "Vitest · Jest · React Testing Library · Playwright (end-to-end) · TDD",
   },
   {
     group: "Cloud / Infra",
@@ -35,14 +35,13 @@ const experiences = [
     bullets: [
       "Built the visual storefront builder on Puck. Merchants edit their live store on a canvas, preview a draft, publish without a deploy and restore earlier versions.",
       "Added drafts, version history, undo, a guided setup, and publish checks that warn about low contrast and hard-to-read text.",
-      "Wrote the parts catalog the builder uses: 37 parts (header, hero, menu, cart, checkout, order pages, footer, page blocks), each with several looks.",
-      "Primary engineer on the Keenu One storefront (Next.js 16, React 19). Wrote about 82% of the code; 10 brands run on it, each on its own domain.",
+      "Wrote the parts catalog the builder uses (header, hero, menu, cart, checkout, order pages, footer, page blocks), each part with several looks.",
+      "Main author of the Keenu One storefront (Next.js, React, TypeScript). Built it from the first commit. 10 brands run on it, each on its own domain.",
       "Built the theme system: a registry with a typed config, tenant lookup in middleware, and lint rules that keep themes apart. Eight of the themes are mostly mine.",
-      "Built custom domains end to end: database migration and Go API in the merchants service, the resolver in the Go BFF, the admin screen in the portal, and the storefront cookie.",
-      "Wrote 1,200+ of the storefront's unit test files (Vitest) and all 44 Playwright end-to-end specs.",
-      "Top contributor to the storefront's Go BFF. Took gateway test coverage from about 30% to 99% and logic coverage from about 54% to 99%, and added race-detector runs to CI.",
+      "Built custom domains end to end, from the dashboard screen to the backend services.",
+      "Wrote the storefront's unit and end-to-end tests (Vitest, Playwright).",
       "Run the storefront's CI/CD and its staging and production deploys.",
-      "Built keenucapital.com (Astro) and keenu.pk (Next.js 16), and moved the company's marketing sites to AWS with Terraform.",
+      "Built keenucapital.com (Astro) and keenu.pk (Next.js), and moved the company's marketing sites to AWS with Terraform.",
       "Earlier, led frontend on Bazaar's grocery web app (Next.js, NestJS BFF). Worked with one other engineer on the image and CDN pipeline: LCP down 40%, INP 169 ms, Lighthouse 92, CDN costs down about $450 a month.",
       "Grew Google organic clicks on that app from 0 to 156K, moved it from MUI to Tailwind and Radix, and built a gamification feature that raised average order value by 47%. The app was shut down in 2026.",
     ],
@@ -93,21 +92,23 @@ const AboutMe = () => {
                   Keenu One storefront
                 </span>
                 , a restaurant ordering platform where one Next.js codebase
-                serves 10 brands on their own domains. I wrote most of it.
+                serves 10 brands on their own domains. I built it from the first
+                commit.
                 Since October I&apos;ve been building the visual builder that
                 lets merchants edit and publish their store themselves.
               </p>
               <p>
-                I work across the stack. I&apos;m the top contributor to the
-                storefront&apos;s Go BFF, I built custom domains across the Go
-                services, the portal and the storefront, and I run the CI/CD and
-                deploys. Before Keenu I led frontend on Bazaar&apos;s grocery
+                I&apos;m a JavaScript and TypeScript developer first. I built
+                custom domains end to end, from the dashboard screen to the
+                backend services, and I run the storefront&apos;s CI/CD and
+                deploys. I also shipped features in the team&apos;s Go services
+                using AI coding tools. Before Keenu I led frontend on Bazaar&apos;s grocery
                 web app and got it to pass Core Web Vitals on Pakistani 3G/4G.
               </p>
               <p>
                 I use coding agents every day. What makes that safe on a large
-                codebase is the checks around it: typed API clients, 1,200+ test
-                files, theme parity suites and lint rules on module boundaries.
+                codebase is the checks around it: typed API clients, unit and
+                end-to-end tests, theme parity suites and lint rules on module boundaries.
                 I still review and own every merge.
               </p>
             </div>

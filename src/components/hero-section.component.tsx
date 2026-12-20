@@ -42,7 +42,7 @@ const HeroSection = () => {
               style={{ color: `rgb(var(--text-secondary))` }}
             >
               <p>
-                I&apos;m the primary engineer on the{" "}
+                I&apos;m the main author of the{" "}
                 <a
                   href="https://www.sirocpk.com"
                   target="_blank"
@@ -50,22 +50,15 @@ const HeroSection = () => {
                   className="link-accent"
                 >
                   Keenu One storefront
-                </a>{" "}
-                and wrote about <span className="tabular-nums">82%</span> of its
-                code. My latest work is the visual storefront builder: merchants
+                </a>
+                . I built it from the first commit. My latest work is the visual storefront builder: merchants
                 edit their live store on a canvas, preview a draft, publish
                 without a deploy, and restore an earlier version if they need
-                to. I also wrote{" "}
-                <span className="tabular-nums">1,200+</span> of its unit test
-                files and all <span className="tabular-nums">44</span> Playwright
-                end-to-end specs, and I run its CI/CD and production deploys.
+                to. I also wrote its unit and end-to-end tests (Vitest,
+                Playwright), and I run its CI/CD and production deploys.
               </p>
               <p>
-                On the backend I&apos;m the top contributor to the storefront&apos;s{" "}
-                <span style={{ color: `rgb(var(--text-primary))` }}>Go</span>{" "}
-                BFF, where I took gateway test coverage from about{" "}
-                <span className="tabular-nums">30%</span> to{" "}
-                <span className="tabular-nums">99%</span>. Before Keenu I led
+                Before Keenu I led
                 frontend on Bazaar&apos;s grocery web app: Core Web Vitals passed,{" "}
                 <span className="tabular-nums">INP 169 ms</span>, Lighthouse{" "}
                 <span className="tabular-nums">92</span>, and Google organic

@@ -5,7 +5,7 @@
 % Layout follows Jake Gutierrez's résumé template (MIT), the same structure as
 % his Overleaf résumé that got the best response rate. Numbers re-verified
 % against the KeenuOne repos with git blame on 2026-12-20:
-%   storefront: 433,360 of 527,907 src lines (82%); 1,521 of 2,083 non-merge commits
+%   storefront: he is the main author (no percentage on the résumé: his call)
 %   tests: 1,200+ unit test files first added by Abdul; all 44 Playwright e2e specs
 %   live brands on one codebase (HTTP 200): 10
 %   builder: portal editor 94.7%, storefront canvas 99.4%, builder logic 97% his
@@ -99,7 +99,7 @@
 
 \begin{center}
   {\LARGE \textbf{Malik Abdul Rehman Khursheed}} \\ \vspace{3pt}
-  \textit{Senior Full-Stack Engineer (React, Next.js, TypeScript, Node.js, Go, PostgreSQL)} \\ \vspace{3pt}
+  \textit{Senior Full-Stack Engineer (React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL)} \\ \vspace{3pt}
   \small Islamabad, Pakistan (UTC+5), open to remote $|$
   +92 304 591 9454 $|$
   \href{mailto:malik.ali5560@gmail.com}{malik.ali5560@gmail.com} \\ \vspace{1pt}
@@ -109,32 +109,30 @@
 \end{center}
 
 \vspace{-4pt}
-\small Senior full-stack engineer with about six years of experience, mostly in React, Next.js and TypeScript,
-with Go and Node.js on the backend. I'm the primary engineer on the Keenu One storefront, a multi-tenant
-Next.js app that runs 10 live brands from one codebase, and I built the visual builder merchants use to
-edit and publish their stores. Before that I led frontend on Bazaar's grocery web app.
+\small Senior full-stack engineer with about six years of experience. I built Keenu One's restaurant storefront
+and the store builder behind it, and they now run 10 restaurant brands. I work mostly in React, Next.js
+and TypeScript, with Node.js and NestJS on the backend.
 
 %-----------KEY ACHIEVEMENTS-----------
 \section{KEY ACHIEVEMENTS}
 \resumeBulletsStart
-    \resumeItem{\textbf{10 brands on one codebase:} Built the Keenu One storefront from its first commit. It now serves 10 live brands on their own domains. Wrote about 82\% of its code.}
-    \resumeItem{\textbf{Visual store builder:} Built the editor merchants use to change their live store on a canvas, preview a draft and publish without a deploy, with version history and restore.}
-    \resumeItem{\textbf{Backend test coverage:} Took the Go backend-for-frontend's gateway test coverage from about \textbf{30\%} to \textbf{99\%} and added race-detector runs to CI.}
-    \resumeItem{\textbf{Web Vitals and CDN cost:} Co-led the image and CDN pipeline on Bazaar's web app. LCP down \textbf{40\%}, Core Web Vitals passed, CDN costs down \textbf{\$450/month}.}
-    \resumeItem{\textbf{Revenue impact:} Built the gamification feature that raised average order value by \textbf{47\%}.}
+    \resumeItem{\textbf{Keenu One storefront:} Main author from the first commit. One Next.js app that runs \textbf{10} restaurant brands, each on its own domain.}
+    \resumeItem{\textbf{Store builder:} Built the editor that lets merchants change their own store and publish it, with no developer and no deploy.}
+    \resumeItem{\textbf{Web performance:} Cut LCP by \textbf{40\%} on Bazaar's web app, passed Core Web Vitals and saved \textbf{\$450} a month on CDN.}
+    \resumeItem{\textbf{Revenue:} Built a gamification feature that raised average order value by \textbf{47\%}.}
 \resumeBulletsEnd
 
 %-----------TECHNICAL SKILLS-----------
 \section{TECHNICAL SKILLS}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Languages}: TypeScript, JavaScript, Go, HTML, CSS, SQL, Python (basic) \\
+    \textbf{Languages}: TypeScript, JavaScript, HTML, CSS, SQL, Python (basic) \\
     \textbf{Frontend}: React, Next.js (App Router, Server Components), Zustand, Redux Toolkit, React Query, Zod, Tailwind CSS, Radix UI, MUI, SCSS \\
-    \textbf{Backend}: Node.js, NestJS, Go (go-zero), REST APIs, OpenAPI, backend-for-frontend, multi-tenancy, PostgreSQL \\
-    \textbf{Testing}: Vitest, Jest, React Testing Library, Playwright, Go testing \\
+    \textbf{Backend}: Node.js, NestJS, REST APIs, PostgreSQL \\
+    \textbf{Testing}: Vitest, Jest, React Testing Library, Playwright \\
     \textbf{Cloud and DevOps}: AWS (S3, CloudFront, ACM, Route 53), Terraform, Docker, Kubernetes deployments, GitHub Actions, CI/CD, Vercel \\
-    \textbf{Performance and SEO}: Core Web Vitals (LCP, INP, CLS), Lighthouse, image optimization, CDN caching, technical SEO, structured data \\
-    \textbf{Practices}: code review, mentoring, SOLID, Agile, AI-assisted development (Claude Code, Cursor)
+    \textbf{Performance and SEO}: Core Web Vitals, image optimization, CDN caching, technical SEO \\
+    \textbf{Other}: code review, mentoring, AI coding tools (Claude Code, Cursor)
   }}
 \end{itemize}
 \vspace{-12pt}
@@ -147,21 +145,20 @@ edit and publish their stores. Before that I led frontend on Bazaar's grocery we
     {Bazaar Technologies, Islamabad}{Mar 2023 - Present}
     {Senior Software Engineer II, Keenu One}{Jul 2026 - Present}
     \resumeItemListStart
-      \resumeItem{Primary engineer on the Keenu One storefront (Next.js 16, React 19, TypeScript). Started it in May 2026 and took it to 10 live brands, including sirocpk.com, ifyoulikecheese.com and caffepraha.com.}
-      \resumeItem{Designed the theme system so a new brand ships as a theme plus config, not a new project. Built 8 of its 11 themes.}
-      \resumeItem{Built the visual storefront builder: a catalog of \textbf{37} parts (header, menu, cart, checkout, footer and more), each with several looks. Merchants click any text or block on their real store to change it, build custom pages and publish with drafts, undo, version history and contrast checks.}
-      \resumeItem{Built custom domains end to end: domains table and API in the Go merchants service, resolver in the Go BFF, admin screen in the merchant dashboard.}
-      \resumeItem{Wrote most of the storefront's tests: \textbf{1,200+} Vitest unit test files and all \textbf{44} Playwright end-to-end specs, run on every push in GitHub Actions.}
-      \resumeItem{Run the storefront's CI/CD, its Docker image and releases to staging and production.}
-      \resumeItem{Top contributor to the storefront's Go backend-for-frontend (tenant resolution, menu, checkout and orders). Also worked in the Go merchants, identity, menu and order services.}
-      \resumeItem{Built keenucapital.com and keenu.pk, rebuilt bazaartech.com in Astro, and set up their AWS hosting in Terraform (S3, CloudFront, ACM, Route 53).}
+      \resumeItem{Main author of the Keenu One storefront (Next.js, React, TypeScript). Built it from scratch in May 2026; it now runs 10 restaurant brands, including sirocpk.com and caffepraha.com.}
+      \resumeItem{Designed the theme system, so a new brand is a theme and some config, not a new project.}
+      \resumeItem{Built the store builder in the merchant dashboard. Merchants edit their real store on screen, preview the changes and publish without a deploy.}
+      \resumeItem{Built custom domains end to end, from the dashboard screen to the backend services.}
+      \resumeItem{Wrote the storefront's unit and end-to-end tests (Vitest, Playwright) and set up its CI/CD and releases.}
+      \resumeItem{Shipped features in the team's Go services with AI coding tools, mainly the API behind the storefront.}
+      \resumeItem{Built keenucapital.com and keenu.pk and hosted them on AWS with Terraform.}
     \resumeItemListEnd
   \resumeSubSubheading
     {Senior Software Engineer}{Dec 2024 - Jul 2026}
     \resumeItemListStart
       \resumeItem{Led frontend of Bazaar's B2C grocery web app (Next.js, NestJS BFF) for 100k+ active users, until it was retired in 2026.}
-      \resumeItem{Co-led the image and CDN work that cut LCP by 40\%, passed Core Web Vitals at Lighthouse 92 and saved about \$450 a month.}
-      \resumeItem{Technical SEO that grew Google organic search from near zero to \textbf{156K} clicks.}
+      \resumeItem{Co-led the image and CDN work that cut LCP by 40\% and saved about \$450 a month.}
+      \resumeItem{Did the technical SEO that took Google organic search from near zero to \textbf{156K} clicks.}
       \resumeItem{Built the gamification feature that raised average order value by 47\%.}
     \resumeItemListEnd
   \resumeSubSubheading
@@ -177,8 +174,7 @@ edit and publish their stores. Before that I led frontend on Bazaar's grocery we
     \resumeItemListStart
       \resumeItem{Hired, mentored and managed a team of \textbf{24} junior frontend developers, reporting to the Frontend Lead.}
       \resumeItem{Delivered client projects in React, Next.js and Angular.}
-      \resumeItem{Introduced the Component-Container pattern to keep UI apart from business logic.}
-      \resumeItem{Added React Query to older Redux-heavy apps, cutting duplicate API calls.}
+      \resumeItem{Brought in the Component-Container pattern and React Query on older Redux apps.}
     \resumeItemListEnd
   \resumeSubSubheading
     {Junior Node.js Developer}{Aug 2021 - Oct 2021}
@@ -198,8 +194,8 @@ edit and publish their stores. Before that I led frontend on Bazaar's grocery we
 %-----------PROJECTS-----------
 \section{HIGHLIGHTED PROJECTS}
 \resumeBulletsStart
-    \resumeItem{\textbf{Keenu One Storefront}: \href{https://www.sirocpk.com}{sirocpk.com}, \href{https://www.ifyoulikecheese.com}{ifyoulikecheese.com}, \href{https://www.caffepraha.com}{caffepraha.com}, \href{https://www.downsouth.coffee}{downsouth.coffee}, \href{https://www.cantinapk.com}{cantinapk.com} and 5 more $|$ Next.js 16, React 19, TypeScript, Go}
-    \resumeItem{\textbf{Keenu One Merchant Dashboard and Store Builder}: \href{https://console.keenu.one}{console.keenu.one} (login required) $|$ React 19, Vite, TypeScript, Puck}
+    \resumeItem{\textbf{Keenu One Storefront}: \href{https://www.sirocpk.com}{sirocpk.com}, \href{https://www.ifyoulikecheese.com}{ifyoulikecheese.com}, \href{https://www.caffepraha.com}{caffepraha.com}, \href{https://www.downsouth.coffee}{downsouth.coffee}, \href{https://www.cantinapk.com}{cantinapk.com} and 5 more $|$ Next.js, React, TypeScript}
+    \resumeItem{\textbf{Keenu One Merchant Dashboard and Store Builder}: \href{https://console.keenu.one}{console.keenu.one} (login required) $|$ React, Vite, TypeScript}
     \resumeItem{\textbf{Company sites}: \href{https://keenucapital.com}{keenucapital.com} (Astro), \href{https://keenu.pk}{keenu.pk} (Next.js) $|$ AWS, Terraform}
     \resumeItem{\textbf{Check My DBS}: DBS certificate verification for UK companies $|$ React, Next.js, TypeScript, RTK Query}
 \resumeBulletsEnd

@@ -43,7 +43,7 @@ function FeaturedRow({ project }: { project: Project }) {
                 background: `rgb(var(--accent-soft))`,
               }}
             >
-              primary engineer
+              main author
             </span>
           )}
         </h3>
